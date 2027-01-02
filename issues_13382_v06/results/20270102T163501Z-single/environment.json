@@ -1,0 +1,35 @@
+{
+  "upstream": "0a3a2196f215ce961b5f937682c762299c847f5f",
+  "checkpoint": "360ce87c6f5b6d88a0744d1cf1c5e267f2ca91be",
+  "gpu": "NVIDIA H200",
+  "gpu_bytes": 150109880320,
+  "driver": "580.126.20",
+  "python": "3.12.13",
+  "cuda": "13.0",
+  "torch_build": "2.14.0+cu130",
+  "cpu_threads": 4,
+  "packages": {
+    "vllm": "0.36.0",
+    "torch": "2.14.0",
+    "torchaudio": "2.11.1",
+    "transformers": "5.22.0",
+    "minicpmo-utils": "2.0.7",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.4.6"
+  },
+  "settings": {
+    "silence_prefix": true,
+    "flow_steps": 10,
+    "flow_fp16": true,
+    "cache_setup": true,
+    "cuda_graphs": true,
+    "hift_fp16": true,
+    "warmup_variable_chunks": false,
+    "stream_block_frames": 13,
+    "first_flush_min": 8
+  },
+  "runtime_prompt_cache_size": 4,
+  "setup_capacity": 1,
+  "seed": 13382,
+  "script_sha256": "83f9002f2acc6e4a278744cb95db5fade79664e3bf6bc3f64ebbc31dc70540ce"
+}

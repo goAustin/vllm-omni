@@ -1,0 +1,12 @@
+{"turn": 1, "reference": "A", "prompt_key": "74a91e5ecacd7168a706dc751613ffa55c9c4c25e2af205ddca5c9a32549e01a", "setup_ms": 254.11472, "samples": 150720, "encode_calls": 1, "setup_calls": 1}
+{"turn": 2, "reference": "B", "prompt_key": "04d7e135b49dfeab91632f897a80df3f71942df08f282d18b50833e944432220", "setup_ms": 228.946857, "samples": 150720, "encode_calls": 1, "setup_calls": 1}
+{"turn": 3, "reference": "A", "prompt_key": "74a91e5ecacd7168a706dc751613ffa55c9c4c25e2af205ddca5c9a32549e01a", "setup_ms": 153.805913, "samples": 150720, "encode_calls": 0, "setup_calls": 1}
+{"turn": 4, "reference": "B", "prompt_key": "04d7e135b49dfeab91632f897a80df3f71942df08f282d18b50833e944432220", "setup_ms": 154.955471, "samples": 150720, "encode_calls": 0, "setup_calls": 1}
+{"turn": 5, "reference": "A", "prompt_key": "74a91e5ecacd7168a706dc751613ffa55c9c4c25e2af205ddca5c9a32549e01a", "setup_ms": 154.63161, "samples": 150720, "encode_calls": 0, "setup_calls": 1}
+{"turn": 6, "reference": "B", "prompt_key": "04d7e135b49dfeab91632f897a80df3f71942df08f282d18b50833e944432220", "setup_ms": 164.114409, "samples": 150720, "encode_calls": 0, "setup_calls": 1}
+{"turn": 7, "reference": "A", "prompt_key": "74a91e5ecacd7168a706dc751613ffa55c9c4c25e2af205ddca5c9a32549e01a", "setup_ms": 153.587337, "samples": 150720, "encode_calls": 0, "setup_calls": 1}
+{"turn": 8, "reference": "B", "prompt_key": "04d7e135b49dfeab91632f897a80df3f71942df08f282d18b50833e944432220", "setup_ms": 158.323714, "samples": 150720, "encode_calls": 0, "setup_calls": 1}
+{"turn": 9, "reference": "A", "prompt_key": "74a91e5ecacd7168a706dc751613ffa55c9c4c25e2af205ddca5c9a32549e01a", "setup_ms": 167.128003, "samples": 150720, "encode_calls": 0, "setup_calls": 1}
+{"turn": 10, "reference": "B", "prompt_key": "04d7e135b49dfeab91632f897a80df3f71942df08f282d18b50833e944432220", "setup_ms": 154.556042, "samples": 150720, "encode_calls": 0, "setup_calls": 1}
+{"turn": 11, "reference": "A", "prompt_key": "74a91e5ecacd7168a706dc751613ffa55c9c4c25e2af205ddca5c9a32549e01a", "setup_ms": 154.56541, "samples": 150720, "encode_calls": 0, "setup_calls": 1}
+{"turn": 12, "reference": "B", "prompt_key": "04d7e135b49dfeab91632f897a80df3f71942df08f282d18b50833e944432220", "setup_ms": 155.448988, "samples": 150720, "encode_calls": 0, "setup_calls": 1}

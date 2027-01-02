@@ -1,0 +1,17 @@
+<V06_RUNTIME>/env/lib/python3.12/site-packages/minicpmo/_compat.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources  # noqa: F401
+..........................                                               [100%]
+=============================== warnings summary ===============================
+../../../..<V06_RUNTIME>/env/lib/python3.12/site-packages/_pytest/config/__init__.py:1636
+  <V06_RUNTIME>/env/lib/python3.12/site-packages/_pytest/config/__init__.py:1636: PytestConfigWarning: Unknown config option: asyncio_mode
+
+    self._warn_or_fail_if_strict(f"Unknown config option: {key}\n")
+
+vllm_omni/__init__.py:22
+  <REPO>/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+  This typically happens in development mode before building.
+  Using fallback version 'dev'.
+    from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+26 passed, 2 warnings in 9.16s

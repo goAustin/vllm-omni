@@ -1,0 +1,36 @@
+{
+  "turns": 12,
+  "encode_hits": 10,
+  "setup_hits": 0,
+  "setup_ms_p50": 155.2022295,
+  "setup_ms_p95": 240.27239534999998,
+  "graphs_start": {
+    "causal HiFT": 5,
+    "causal Flow": 6
+  },
+  "graphs_end": {
+    "causal HiFT": 5,
+    "causal Flow": 11
+  },
+  "startup_bytes": {
+    "allocated": 5069658624,
+    "reserved": 6190792704
+  },
+  "before_evict_bytes": {
+    "allocated": 6522380288,
+    "reserved": 7052722176
+  },
+  "after_evict_bytes": {
+    "allocated": 6318106112,
+    "reserved": 6790578176
+  },
+  "before_evict_delta_mib": {
+    "allocated": 1385.42333984375,
+    "reserved": 822.0
+  },
+  "after_evict_delta_mib": {
+    "allocated": 1190.6123046875,
+    "reserved": 572.0
+  },
+  "all_prompts_evicted": true
+}
